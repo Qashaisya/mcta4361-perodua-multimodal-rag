@@ -20,3 +20,4 @@ perodua_rag_3d/
 │   ├── outputs.csv                 # Raw retrieval & generator outputs per query
 │   └── outputs_judged.csv          # Judge scores + manual human faithfulness scores
 └── README.md
+```
