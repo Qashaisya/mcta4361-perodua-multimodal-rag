@@ -29,13 +29,14 @@ perodua_rag_3d/
 
 ## 2. Models & Prompts
 
-- **Multimodal Retriever:** `siglip_3d`
-- **Text-Only Baseline:** `bge_text`
-- **Generator / Automated Judge:** `llama3.2:3b` (temperature `0`)
+- **Multimodal Retriever:** `siglip_3d` (`google/siglip-base-patch16-224`, 86M)
+- **Text-Only Baseline:** `bge_text` (`BAAI/bge-small-en-v1.5`, 33M)
+- **Generator (answers):** `qwen2.5:7b-instruct` (temperature `0`)
+- **Automated Judge:** `llama3.2:3b` (temperature `0`)
 - **Rubric (Groundedness / Faithfulness):**
-  - `2` = every claim is supported by the retrieved items
-  - `1` = some claims are supported, some are not
-  - `0` = not supported, or contradicts the retrieved items
+  - `2` = every claim in the answer is supported by the retrieved items
+  - `1` = partly supported
+  - `0` = not supported
 
 ---
 
@@ -60,8 +61,8 @@ Evaluated on **20 rows** (`q3d-01` to `q3d-10`, across both `siglip_3d` and `bge
 
 1. **`q3d-07` — Windshield wiper frame (Text to 3D)**
    - **What came back:** Both `bge_text` (`MRR = 1.00`, `cad-15` at Rank #1) and `siglip_3d` (`MRR = 0.25`, `cad-15` at Rank #4) returned *"Not found in the maintenance and inspection records."* (`0` from both human and judge).
-   - **Why it failed:** This was a **generation refusal error**, not a retrieval miss—the correct model (`cad-15`) was inside the top 5 for both systems, but `llama3.2:3b` refused to answer from it.
-   - **Proposed fix:** Tighten the answer prompt to explicitly instruct the generator to cite any matching `cad-*` item description in the retrieved context, and test a stronger generator model.
+   - **Why it failed:** This was a **generation refusal error**, not a retrieval miss—the correct model (`cad-15`) was inside the top 5 for both systems, but `qwen2.5:7b-instruct` refused to answer from it.
+   - **Proposed fix:** Tighten the answer prompt to explicitly instruct the generator to cite any matching `cad-*` item description in the retrieved context, and verify whether `cad-15`'s metadata wording matches the query phrasing.
 
 2. **`q3d-08` — Front bumper (Text to 3D)**
    - **What came back:** `bge_text` retrieved `cad-16` at Rank #1 (`MRR = 1.00`, `1607.7 ms`) and cited `[cad-16]` (`GrabCAD - Bumper (exercise)`). `siglip_3d` retrieved `cad-17` at Rank #5 (`MRR = 0.20`, `1586.2 ms`) behind door panels (`cad-14`, `cad-13`, `cad-12`) and side mirror (`cad-22`), and cited `[cad-17]` (`2013 Porsche Cayman front bumper`).
@@ -78,4 +79,4 @@ Evaluated on **20 rows** (`q3d-01` to `q3d-10`, across both `siglip_3d` and `bge
 ## 5. How to Reproduce Round 1
 1. Open `src/rag_3d_eval_round1.ipynb` in Google Colab.
 2. Mount Google Drive containing the `perodua_rag_3d/` folder (with `.stl`, `.png`, and `.faiss` assets).
-3. Run all cells to execute retrieval, generate answers, run `llama3.2:3b` judging, and compute the agreement metrics from `eval/outputs_judged.csv`.
+3. Run all cells to execute retrieval, generate answers with `qwen2.5:7b-instruct`, run `llama3.2:3b` judging, and compute the agreement metrics from `eval/outputs_judged.csv`.
