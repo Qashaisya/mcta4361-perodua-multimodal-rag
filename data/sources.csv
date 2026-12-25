@@ -1,0 +1,26 @@
+id,source_type,source_name,url,license,description
+cad-01,public,GrabCAD - Disc Brake Assembly by [Author],https://grabcad.com/library/disc-brake-assembly-11,Per-model CC,disc brake assembly
+cad-02,public,GrabCAD - Disc Brake by [Author],https://grabcad.com/library/disc-brake-33,Per-model CC,disc brake rotor
+cad-03,public,GrabCAD - Spark Plug 3D Model AutoCAD Design by [Author],https://grabcad.com/library/spark-plug-3d-model-autocad-design-1,Per-model CC,spark plug
+cad-04,public,GrabCAD - Engine Spark Plug High Detail 3D Design by [Author],https://grabcad.com/library/engine-spark-plug-high-detail-3d-design-1,Per-model CC,engine spark plug
+cad-05,public,GrabCAD - Car Wing Mirror by [Author],https://grabcad.com/library/car-wing-mirror-1,Per-model CC,car side mirror
+cad-06,public,GrabCAD - Side Mirror of the Electric Car Dubina Evo by [Author],https://grabcad.com/library/side-mirror-of-the-electric-car-dubina-evo-1,Per-model CC,car side mirror
+cad-07,public,GrabCAD - Car Alloy Wheel Rim 3D Model by [Author],https://grabcad.com/library/car-alloy-wheel-rim-3d-model-1,Per-model CC,alloy wheel rim
+cad-08,public,GrabCAD - Alloy Wheel / Car Wheel Rim SolidWorks by [Author],https://grabcad.com/library/alloy-wheel-car-wheel-rim-solidworks-1,Per-model CC,alloy wheel rim
+cad-09,public,GrabCAD - Car Piston by [Author],https://grabcad.com/library/car-piston-9,Per-model CC,engine piston
+cad-10,public,Printables - Car Piston by mad3craft,https://www.printables.com/model/782345-car-piston,Per-model CC,engine piston
+cad-11,public,GrabCAD - Engine Piston by [Author],https://grabcad.com/library/engine-piston-33/details?folder_id=13804684,Per-model CC,engine piston
+cad-12,public,GrabCAD - Car Door by [Author],https://grabcad.com/library/car-door-34,Per-model CC,car door panel
+cad-13,public,GrabCAD - Car Door by [Author],https://grabcad.com/library/201507,Per-model CC,car door panel
+cad-14,public,GrabCAD - Door Panel by [Author],https://grabcad.com/library/188030,Per-model CC,car door panel
+cad-15,public,GrabCAD - Conventional Frame Wiper by [Author],https://grabcad.com/library/conventional-frame-wiper-1,Per-model CC,windshield wiper blade
+cad-16,public,GrabCAD - Bumper (exercise) by [Author],https://grabcad.com/library/bumper-exercise-1,Per-model CC,car front bumper
+cad-17,public,GrabCAD - Porsche Cayman front bumper by Tibor,https://grabcad.com/library/porsche-cayman-front-bumper-1,Per-model CC,"2013 Porsche Cayman front bumper (STL, OBJ)"
+cad-18,public,GrabCAD - Exhaust Manifold by [Author],https://grabcad.com/library/exhaust-manifold-293,Per-model CC,exhaust manifold
+cad-19,public,GrabCAD - Exhaust Manifold Curved Tips by [Author],https://grabcad.com/library/exhaust-manifold-curved-tips-1,Per-model CC,exhaust manifold
+cad-20,public,GrabCAD - Shock Absorber by [Author],https://grabcad.com/library/shock-absorber-531,Per-model CC,shock absorber strut
+cad-21,public,GrabCAD - Shock_Absorber by [Author],https://grabcad.com/library/shock_absorber-7,Per-model CC,shock absorber strut
+q_shock_absorber,public,Wikimedia Commons - Shock absorber by Avsar Aras,https://commons.wikimedia.org/wiki/File:Mini_Shocks.JPG ,CC BY-SA 3.0,query image: miniature oil-filled coilover shock absorber
+q_disc_brake,public,Wikimedia Commons - Disc brake by David Monniaux,https://en.wikipedia.org/wiki/File:Disk_brake_dsc03682.jpg ,CC BY-SA 2.0 FR,query image: automotive disc brake rotor
+cad-22,own,Autodesk Fusion 360 (own CAD model),N/A (own model),Own,Side mirror (modeled in Autodesk Fusion 360)
+cad-23,own,Autodesk Fusion 360 (own CAD model),N/A (own model),Own,Piston (modeled in Autodesk Fusion 360)

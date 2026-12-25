@@ -1,0 +1,11 @@
+owner,query_id,query,query_image,relevant_ids,reference_answer,cross_modal
+2315184,q3d-01,Find the 3D CAD model matching this automotive disc brake rotor photo.,q_disc_brake.jpg,"cad-01, cad-02",3D CAD model matching the disc brake rotor in q_disc_brake.png [cad-01;cad-02].,Yes (Image to 3D)
+2315184,q3d-02,Find the 3D reference model for the engine spark plug.,,"cad-03, cad-04",3D reference model for the engine spark plug [cad-03;cad-04].,Yes (Text to 3D)
+2315184,q3d-03,Show the 3D CAD model of the car side wing mirror.,,"cad-05, cad-06, cad-22",3D CAD model of the car side wing mirror [cad-05;cad-06].,Yes (Text to 3D)
+2315184,q3d-04,Find the 3D CAD model of the alloy wheel rim.,,"cad-07, cad-08",3D CAD model of the alloy wheel rim [cad-07;cad-08].,Yes (Text to 3D)
+2315184,q3d-05,Retrieve the 3D model of the engine piston.,,"cad-09, cad-10, cad-11, cad-23",3D model of the engine piston [cad-09;cad-10;cad-11].,Yes (Text to 3D)
+2315184,q3d-06,Show the 3D CAD model of the car door panel.,,"cad-12, cad-13, cad-14",3D CAD model of the car door panel [cad-12;cad-13;cad-14].,Yes (Text to 3D)
+2315184,q3d-07,Find the 3D model for the windshield wiper frame.,,cad-15,3D model for the windshield wiper frame [cad-15].,Yes (Text to 3D)
+2315184,q3d-08,Retrieve the 3D CAD model of the car front bumper.,,"cad-16, cad-17",3D CAD model of the car front bumper [cad-16].,Yes (Text to 3D)
+2315184,q3d-09,Show the 3D CAD model of the exhaust manifold.,,"cad-18, cad-19",3D CAD model of the exhaust manifold [cad-17;cad-18;cad-19].,Yes (Text to 3D)
+2315184,q3d-10,Find the 3D CAD model matching this leaking shock absorber inspection photo.,q_shock_absorber.jpg,"cad-20, cad-21",3D CAD model matching the leaking shock absorber in q_shock_absorber.png [cad-20;cad-21;cad-22].,Yes (Image to 3D)
