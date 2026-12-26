@@ -1,7 +1,7 @@
 # Perodua Multimodal RAG — 3D Modality (Round 1)
 
 **Course:** MCTA 4361 Natural Language Processing (Semester 1, 2026/2027)  
-**Modality Owner:** 3D / CAD (`cad-*`)  
+**Modality Owner:** 3D / CAD (`cad-*`) — **Qashrina Aisya binti Mohd Nazarudin (`2315184`)**  
 **Milestone:** Week 13 Checkpoint — Round 1 Individual Evaluation
 
 ---
@@ -18,7 +18,7 @@ perodua_rag_3d/
 │   └── 3d_owner.csv                # 10 test queries (incl. cross-modal) + ground truth
 ├── eval/
 │   ├── outputs.csv                 # Raw retrieval & generator outputs per query
-│   ├── human_scoring_sheet.csv     # Manual binary (0/1) human faithfulness scores
+│   ├── human_scoring_sheet.csv     # Manual human faithfulness scores (0/1 observed)
 │   ├── outputs_judged.csv          # Merged automated judge + human scores (20/20 rows)
 │   └── round1_rubric_table.csv     # Final aggregated Round 1 metrics table
 └── README.md
@@ -35,9 +35,11 @@ perodua_rag_3d/
 - **Text-Only Baseline:** `bge_text` (`BAAI/bge-small-en-v1.5`, 33M)
 - **Generator (answers):** `qwen2.5:7b-instruct` (temperature `0`)
 - **Automated Judge:** `llama3.2:3b` (temperature `0`)
-- **Rubric (Groundedness / Faithfulness — Binary):**
-  - `1` = supported / grounded in the retrieved items
+- **Rubric (Groundedness / Faithfulness — Proposal `0 / 1 / 2` Prompt):**
+  - `2` = every claim in the answer is supported by the retrieved items
+  - `1` = partly supported
   - `0` = not supported / over-abstention despite relevant retrieval
+  - **Round 1 note:** The judge prompt and parser in `src/rag_3d_eval_round1.ipynb` follow the proposal's `0 / 1 / 2` scale (`\b([012])\b`), but empirically all 20 executed rows scored `0` or `1` (no `2`s) from both `llama3.2:3b` and manual human review.
 
 ---
 
@@ -81,6 +83,6 @@ Evaluated on **20 rows** (`q3d-01` to `q3d-10`, across both `siglip_3d` and `bge
 ## 5. How to Reproduce Round 1
 1. Open `src/rag_3d_eval_round1.ipynb` in Google Colab (CUDA / T4 GPU recommended) with Ollama running locally on `http://localhost:11434`.
 2. Mount Google Drive containing the `perodua_rag_3d/` folder (with `.stl`, `.png`, and `.faiss` assets).
-3. Run the retrieval, generation (`qwen2.5:7b-instruct`), and judging (`llama3.2:3b`) pass to produce fresh `eval/outputs.csv` and `eval/outputs_judged.csv` (this Round 1 submission includes a rerun RAG/judge pass that carried over and reconciled existing binary `0`/`1` human scores).
-4. Merge manual binary (`0`/`1`) scores from `eval/human_scoring_sheet.csv` into `eval/outputs_judged.csv`, then run the rubric/agreement cell to generate `eval/round1_rubric_table.csv`.
+3. Run the retrieval, generation (`qwen2.5:7b-instruct`, temperature `0`), and judging (`llama3.2:3b`, temperature `0`) pass to produce fresh `eval/outputs.csv` and `eval/outputs_judged.csv`.
+4. Merge manual scores from `eval/human_scoring_sheet.csv` into `eval/outputs_judged.csv`, then run the rubric/agreement cell to generate `eval/round1_rubric_table.csv`.
 5. **Execution-order caveat:** In the submitted notebook, the merge and rubric cells were executed post-run out of strict cell order (merge cell at execution `4`, rubric cell at execution `9`), so avoid blind *Run All* if you want to preserve previously merged `human_score` values without first confirming `eval/human_scoring_sheet.csv` is populated.
