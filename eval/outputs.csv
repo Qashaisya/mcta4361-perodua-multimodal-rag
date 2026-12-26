@@ -1,0 +1,142 @@
+query_id,system,cross_modal,query,query_image,relevant_ids,retrieved_top10,retrieved_items_top5,recall@1,recall@5,recall@10,mrr@10,latency_ms,answer,reference_answer,judge_score,judge_raw,human_score
+q3d-01,siglip_3d,Yes,Find the 3D CAD model matching this automotive disc brake rotor photo.,q_disc_brake.jpg,"cad-01,cad-02","cad-01,cad-08,cad-21,cad-22,cad-10,cad-04,cad-23,cad-11,cad-09,cad-06","[cad-01] disc brake assembly (GrabCAD - Disc Brake Assembly by Agrim Sharma)
+[cad-08] alloy wheel rim (GrabCAD - Alloy Wheel / Car Wheel Rim SolidWorks by SRIRAM PASHIKANTI)
+[cad-21] shock absorber strut (GrabCAD - Shock_Absorber by 
+Abir Ahsan Arfat)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-10] engine piston (Printables - Car Piston by mad3craft)",1.0,1.0,1.0,1.0,211021.4,The 3D CAD model matching the automotive disc brake rotor photo is [cad-01] disc brake assembly (GrabCAD - Disc Brake Assembly by Agrim Sharma).,3D CAD model matching the disc brake rotor in q_disc_brake.jpg [cad-01;cad-02].,1,1,
+q3d-01,bge_text,Yes,Find the 3D CAD model matching this automotive disc brake rotor photo.,q_disc_brake.jpg,"cad-01,cad-02","cad-02,cad-23,cad-07,cad-22,cad-01,cad-03,cad-04,cad-05,cad-10,cad-08","[cad-02] disc brake rotor (GrabCAD - Disc Brake by 
+ashish kumar)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-07] alloy wheel rim (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-01] disc brake assembly (GrabCAD - Disc Brake Assembly by Agrim Sharma)",1.0,1.0,1.0,1.0,1662.7,The 3D CAD model matching the automotive disc brake rotor photo is [cad-02] disc brake rotor (GrabCAD - Disc Brake by ashish kumar).,3D CAD model matching the disc brake rotor in q_disc_brake.jpg [cad-01;cad-02].,1,1,
+q3d-02,siglip_3d,Yes,Find the 3D reference model for the engine spark plug.,,"cad-03,cad-04","cad-04,cad-03,cad-21,cad-11,cad-10,cad-19,cad-20,cad-23,cad-18,cad-09","[cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar)
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-21] shock absorber strut (GrabCAD - Shock_Absorber by 
+Abir Ahsan Arfat)
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)
+[cad-10] engine piston (Printables - Car Piston by mad3craft)",1.0,1.0,1.0,1.0,1733.6,The 3D reference model for the engine spark plug is [cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar).,3D reference model for the engine spark plug [cad-03;cad-04].,1,1,
+q3d-02,bge_text,Yes,Find the 3D reference model for the engine spark plug.,,"cad-03,cad-04","cad-03,cad-04,cad-23,cad-10,cad-11,cad-07,cad-19,cad-09,cad-18,cad-22","[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-10] engine piston (Printables - Car Piston by mad3craft)
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)",1.0,1.0,1.0,1.0,1449.2,The 3D reference model for the engine spark plug is [cad-04] Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar.,3D reference model for the engine spark plug [cad-03;cad-04].,1,1,
+q3d-03,siglip_3d,Yes,Show the 3D CAD model of the car side wing mirror.,,"cad-05,cad-06,cad-22","cad-22,cad-13,cad-06,cad-14,cad-05,cad-12,cad-17,cad-09,cad-18,cad-11","[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-13] car door panel (GrabCAD - Car door by 
+borz31)
+[cad-06] car side mirror (GrabCAD - Side Mirror of the Electric Car Dubina Evo by 
+Dubina)
+[cad-14] car door panel (GrabCAD - Door panel by 
+Abhijeet)
+[cad-05] car side mirror (GrabCAD - Car Wing Mirror by Aleksandar Tasevski)",1.0,1.0,1.0,1.0,1104.7,[cad-05] car side mirror (GrabCAD - Car Wing Mirror by Aleksandar Tasevski),3D CAD model of the car side wing mirror [cad-05;cad-06;cad-22].,1,1,
+q3d-03,bge_text,Yes,Show the 3D CAD model of the car side wing mirror.,,"cad-05,cad-06,cad-22","cad-22,cad-05,cad-06,cad-23,cad-03,cad-07,cad-14,cad-13,cad-04,cad-19","[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-05] car side mirror (GrabCAD - Car Wing Mirror by Aleksandar Tasevski)
+[cad-06] car side mirror (GrabCAD - Side Mirror of the Electric Car Dubina Evo by 
+Dubina)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)",1.0,1.0,1.0,1.0,1656.0,The 3D CAD model of the car side wing mirror can be found in [cad-05] car side mirror (GrabCAD - Car Wing Mirror by Aleksandar Tasevski).,3D CAD model of the car side wing mirror [cad-05;cad-06;cad-22].,1,1,
+q3d-04,siglip_3d,Yes,Find the 3D CAD model of the alloy wheel rim.,,"cad-07,cad-08","cad-08,cad-07,cad-10,cad-01,cad-23,cad-11,cad-13,cad-19,cad-14,cad-12","[cad-08] alloy wheel rim (GrabCAD - Alloy Wheel / Car Wheel Rim SolidWorks by SRIRAM PASHIKANTI)
+[cad-07] alloy wheel rim (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith)
+[cad-10] engine piston (Printables - Car Piston by mad3craft)
+[cad-01] disc brake assembly (GrabCAD - Disc Brake Assembly by Agrim Sharma)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))",1.0,1.0,1.0,1.0,1203.2,The 3D CAD model of the alloy wheel rim can be found in [cad-08] and [cad-07].,3D CAD model of the alloy wheel rim [cad-07;cad-08].,1,1,
+q3d-04,bge_text,Yes,Find the 3D CAD model of the alloy wheel rim.,,"cad-07,cad-08","cad-07,cad-08,cad-23,cad-22,cad-03,cad-04,cad-10,cad-19,cad-01,cad-02","[cad-07] alloy wheel rim (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith)
+[cad-08] alloy wheel rim (GrabCAD - Alloy Wheel / Car Wheel Rim SolidWorks by SRIRAM PASHIKANTI)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)",1.0,1.0,1.0,1.0,2787.0,The 3D CAD model of the alloy wheel rim can be found in [cad-07] (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith) and [cad-08] (GrabCAD - Alloy Wheel / Car Wheel Rim SolidWorks by SRIRAM PASHIKANTI).,3D CAD model of the alloy wheel rim [cad-07;cad-08].,1,1,
+q3d-05,siglip_3d,Yes,Retrieve the 3D model of the engine piston.,,"cad-09,cad-10,cad-11,cad-23","cad-10,cad-23,cad-11,cad-09,cad-04,cad-21,cad-03,cad-19,cad-18,cad-07","[cad-10] engine piston (Printables - Car Piston by mad3craft)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)
+[cad-09] engine piston (GrabCAD - Car Piston by meysam salimi)
+[cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar)",1.0,1.0,1.0,1.0,2776.2,"[cad-10], [cad-23], [cad-11], and [cad-09] provide 3D models of the engine piston. You can choose any one of them based on your requirement. For instance, [cad-23] is a piston modeled in Autodesk Fusion 360.",3D model of the engine piston [cad-09;cad-10;cad-11;cad-23].,1,1,
+q3d-05,bge_text,Yes,Retrieve the 3D model of the engine piston.,,"cad-09,cad-10,cad-11,cad-23","cad-23,cad-10,cad-11,cad-09,cad-04,cad-03,cad-07,cad-22,cad-18,cad-05","[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-10] engine piston (Printables - Car Piston by mad3craft)
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)
+[cad-09] engine piston (GrabCAD - Car Piston by meysam salimi)
+[cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar)",1.0,1.0,1.0,1.0,4126.4,"[cad-10], [cad-11], [cad-09] provide 3D models of engine pistons. You can choose from the following options:
+- [cad-10] engine piston (Printables - Car Piston by mad3craft)
+- [cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)
+- [cad-09] engine piston (GrabCAD - Car Piston by meysam salimi)",3D model of the engine piston [cad-09;cad-10;cad-11;cad-23].,1,1,
+q3d-06,siglip_3d,Yes,Show the 3D CAD model of the car door panel.,,"cad-12,cad-13,cad-14","cad-13,cad-14,cad-22,cad-12,cad-06,cad-19,cad-17,cad-08,cad-05,cad-18","[cad-13] car door panel (GrabCAD - Car door by 
+borz31)
+[cad-14] car door panel (GrabCAD - Door panel by 
+Abhijeet)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-12] car door panel (GrabCAD - Car door by 
+Yusuf Furkan Atcı)
+[cad-06] car side mirror (GrabCAD - Side Mirror of the Electric Car Dubina Evo by 
+Dubina)",1.0,1.0,1.0,1.0,837.8,[cad-13] [cad-14] [cad-12],3D CAD model of the car door panel [cad-12;cad-13;cad-14].,1,1,
+q3d-06,bge_text,Yes,Show the 3D CAD model of the car door panel.,,"cad-12,cad-13,cad-14","cad-14,cad-13,cad-12,cad-23,cad-22,cad-03,cad-07,cad-05,cad-04,cad-19","[cad-14] car door panel (GrabCAD - Door panel by 
+Abhijeet)
+[cad-13] car door panel (GrabCAD - Car door by 
+borz31)
+[cad-12] car door panel (GrabCAD - Car door by 
+Yusuf Furkan Atcı)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))",1.0,1.0,1.0,1.0,3362.5,"The 3D CAD model of the car door panel can be found in the following items:
+- [cad-14] car door panel (GrabCAD - Door panel by Abhijeet)
+- [cad-13] car door panel (GrabCAD - Car door by borz31)
+- [cad-12] car door panel (GrabCAD - Car door by Yusuf Furkan Atcı)",3D CAD model of the car door panel [cad-12;cad-13;cad-14].,1,1,
+q3d-07,siglip_3d,Yes,Find the 3D model for the windshield wiper frame.,,cad-15,"cad-14,cad-13,cad-12,cad-15,cad-22,cad-17,cad-10,cad-19,cad-16,cad-06","[cad-14] car door panel (GrabCAD - Door panel by 
+Abhijeet)
+[cad-13] car door panel (GrabCAD - Car door by 
+borz31)
+[cad-12] car door panel (GrabCAD - Car door by 
+Yusuf Furkan Atcı)
+[cad-15] windshield wiper blade (GrabCAD - conventional frame wiper by zainudin)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))",0.0,1.0,1.0,0.25,418.9,Not found in the maintenance and inspection records.,3D model for the windshield wiper frame [cad-15].,1,1,
+q3d-07,bge_text,Yes,Find the 3D model for the windshield wiper frame.,,cad-15,"cad-15,cad-03,cad-23,cad-07,cad-22,cad-05,cad-04,cad-10,cad-18,cad-14","[cad-15] windshield wiper blade (GrabCAD - conventional frame wiper by zainudin)
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-07] alloy wheel rim (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))",1.0,1.0,1.0,1.0,499.7,Not found in the maintenance and inspection records.,3D model for the windshield wiper frame [cad-15].,0,0,
+q3d-08,siglip_3d,Yes,Retrieve the 3D CAD model of the car front bumper.,,"cad-16,cad-17","cad-14,cad-22,cad-13,cad-12,cad-17,cad-08,cad-11,cad-06,cad-19,cad-05","[cad-14] car door panel (GrabCAD - Door panel by 
+Abhijeet)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-13] car door panel (GrabCAD - Car door by 
+borz31)
+[cad-12] car door panel (GrabCAD - Car door by 
+Yusuf Furkan Atcı)
+[cad-17] car front bumper (GrabCAD - Porsche Cayman front bumper by Tibor)",0.0,1.0,1.0,0.2,943.5,[cad-17] car front bumper (GrabCAD - Porsche Cayman front bumper by Tibor),3D CAD model of the car front bumper [cad-16;cad-17].,1,1,
+q3d-08,bge_text,Yes,Retrieve the 3D CAD model of the car front bumper.,,"cad-16,cad-17","cad-16,cad-17,cad-23,cad-03,cad-07,cad-22,cad-04,cad-05,cad-18,cad-13","[cad-16] car front bumper (GrabCAD - Bumper (exercise) by TS Design)
+[cad-17] car front bumper (GrabCAD - Porsche Cayman front bumper by Tibor)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-07] alloy wheel rim (GrabCAD - Car Alloy Wheel Rim 3D Model by Tharuka Samajith)",1.0,1.0,1.0,1.0,1363.3,The 3D CAD model of the car front bumper is [cad-16] car front bumper (GrabCAD - Bumper (exercise) by TS Design).,3D CAD model of the car front bumper [cad-16;cad-17].,1,1,
+q3d-09,siglip_3d,Yes,Show the 3D CAD model of the exhaust manifold.,,"cad-18,cad-19","cad-19,cad-18,cad-11,cad-22,cad-23,cad-09,cad-20,cad-02,cad-16,cad-10","[cad-19] exhaust manifold (GrabCAD - Exhaust Manifold Curved Tips by 
+Mahmoud Kobeissy)
+[cad-18] exhaust manifold (GrabCAD - Exhaust Manifold by Mubashir Azhar)
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))",1.0,1.0,1.0,1.0,2121.0,The 3D CAD model of the exhaust manifold is available in [cad-19] (GrabCAD - Exhaust Manifold Curved Tips by Mahmoud Kobeissy) and [cad-18] (GrabCAD - Exhaust Manifold by Mubashir Azhar).,3D CAD model of the exhaust manifold [cad-18;cad-19].,1,1,
+q3d-09,bge_text,Yes,Show the 3D CAD model of the exhaust manifold.,,"cad-18,cad-19","cad-18,cad-19,cad-23,cad-22,cad-03,cad-04,cad-07,cad-10,cad-05,cad-11","[cad-18] exhaust manifold (GrabCAD - Exhaust Manifold by Mubashir Azhar)
+[cad-19] exhaust manifold (GrabCAD - Exhaust Manifold Curved Tips by 
+Mahmoud Kobeissy)
+[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)",1.0,1.0,1.0,1.0,1089.8,The 3D CAD model of the exhaust manifold can be found in [cad-18] and [cad-19].,3D CAD model of the exhaust manifold [cad-18;cad-19].,1,"1. The answer is partly supported, as only [cad-18] mentions an exhaust manifold, but [cad-19] also mentions an exhaust manifold, although with curved tips.",
+q3d-10,siglip_3d,Yes,Find the 3D CAD model matching this leaking shock absorber inspection photo.,q_shock_absorber.jpg,"cad-20,cad-21","cad-21,cad-04,cad-20,cad-03,cad-11,cad-19,cad-09,cad-10,cad-01,cad-22","[cad-21] shock absorber strut (GrabCAD - Shock_Absorber by 
+Abir Ahsan Arfat)
+[cad-04] engine spark plug (GrabCAD - Engine Spark Plug - High Detail 3D Design by Abdurrahman Najar)
+[cad-20] shock absorber strut (GrabCAD - Shock Absorber by 
+Kliti Hoxha)
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-11] engine piston (GrabCAD - Engine Piston by adham elkhodary)",1.0,1.0,1.0,1.0,1674.7,The 3D CAD model matching the leaking shock absorber inspection photo is [cad-21] shock absorber strut (GrabCAD - Shock_Absorber by Abir Ahsan Arfat).,3D CAD model matching the leaking shock absorber in q_shock_absorber.jpg [cad-20;cad-21].,1,1,
+q3d-10,bge_text,Yes,Find the 3D CAD model matching this leaking shock absorber inspection photo.,q_shock_absorber.jpg,"cad-20,cad-21","cad-23,cad-21,cad-03,cad-22,cad-20,cad-04,cad-07,cad-18,cad-19,cad-10","[cad-23] Piston (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-21] shock absorber strut (GrabCAD - Shock_Absorber by 
+Abir Ahsan Arfat)
+[cad-03] spark plug (GrabCAD - Spark Plug 3D Model - AutoCAD Design by 
+仲孝 何)
+[cad-22] Side mirror (modeled in Autodesk Fusion 360) (Autodesk Fusion 360 (own CAD model))
+[cad-20] shock absorber strut (GrabCAD - Shock Absorber by 
+Kliti Hoxha)",0.0,1.0,1.0,0.5,1553.4,"The 3D CAD model matching the leaking shock absorber inspection photo is [cad-21], which is the shock absorber strut modeled in GrabCAD by Abir Ahsan Arfat.",3D CAD model matching the leaking shock absorber in q_shock_absorber.jpg [cad-20;cad-21].,1,1,
